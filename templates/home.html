@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Security Analyzer - v2</title>
+    <link rel="stylesheet" href="/static/ui.css">
+</head>
+<body>
+
+<h1 class="title">Security Analyzer v2</h1>
+
+<section class="card">
+    <h2>Network Scanner</h2>
+
+    <input id="target" placeholder="Target IP / Host">
+
+    <select id="mode">
+        <option value="quick-tcp">Quick TCP</option>
+        <option value="udp-basic">Basic UDP</option>
+        <option value="tcp-full">Full TCP Service Scan</option>
+    </select>
+
+    <button onclick="startScan()">Run Scan</button>
+
+    <table id="scanTable">
+        <tr>
+            <th>Address</th>
+            <th>Port</th>
+            <th>Protocol</th>
+            <th>Status</th>
+        </tr>
+    </table>
+</section>
+
+<section class="card">
+    <h2>Firewall Rule Checker</h2>
+    <button onclick="addRule()">Add Firewall Rule</button>
+
+    <div id="ruleBox"></div>
+</section>
+
+<script src="/static/app.js"></script>
+</body>
+</html>
